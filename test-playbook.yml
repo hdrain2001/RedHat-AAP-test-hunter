@@ -1,0 +1,7 @@
+---
+- name: Msg test
+  hosts: all
+  tasks:
+    - name: Test
+      debug:
+        msg: "Hello, Test!"
